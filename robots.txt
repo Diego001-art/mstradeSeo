@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/plugins/
+Disallow: /wp-json/
+Disallow: /?s=
+
+Sitemap: https://www.ms-bottrade.ru/sitemap.xml
+
+User-agent: Yandex
+Allow: /
+Disallow: /wp-admin/
+Host: https://www.ms-bottrade.ru
